@@ -1,10 +1,10 @@
-# How sapi works
+# How ajuk works
 
 This describes what the code in this repository does, based on reading the source. The code has not been run against BCA, and this is not a security audit.
 
 ## Overview
 
-sapi is a BCA sandbox balance-inquiry tester. It is not a banking app. An Android screen calls a small Node backend on your computer, and the backend calls BCA's sandbox API.
+ajuk is a BCA sandbox balance-inquiry tester. It is not a banking app. An Android screen calls a small Node backend on your computer, and the backend calls BCA's sandbox API.
 
 ```text
 Phone app  --GET http://127.0.0.1:8787 (USB, adb reverse)-->  Node backend on your computer
@@ -13,7 +13,7 @@ Node backend  --HTTPS-->  https://sandbox.bca.co.id
 
 ## Android app
 
-Source: `app/src/main/java/com/vanipy/sapi/MainActivity.java`
+Source: `app/src/main/java/com/vanipy/ajuk/MainActivity.java`
 
 - One screen: a token field, a "Check backend" button and a "Test BCA balance" button.
 - It sends `GET /health` or `GET /balance` to `http://127.0.0.1:8787` with `Authorization: Bearer <tester token>`. The token must be 64 hex characters.

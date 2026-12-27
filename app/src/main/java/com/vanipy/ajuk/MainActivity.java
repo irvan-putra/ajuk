@@ -1,4 +1,4 @@
-package com.vanipy.sapi;
+package com.vanipy.ajuk;
 import android.app.Activity;import android.graphics.Typeface;import android.os.Bundle;import android.text.InputType;import android.widget.*;import java.io.*;import java.net.*;import java.nio.charset.StandardCharsets;import java.util.concurrent.*;import java.util.stream.Collectors;
 public class MainActivity extends Activity{
     static final String BASE="http://127.0.0.1:8787";

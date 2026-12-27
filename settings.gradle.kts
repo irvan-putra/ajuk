@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "sapi"
+rootProject.name = "ajuk"
 include(":app")

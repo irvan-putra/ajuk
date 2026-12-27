@@ -6,11 +6,11 @@ plugins {
 }
 
 android {
-    namespace = "com.vanipy.sapi"
+    namespace = "com.vanipy.ajuk"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.vanipy.sapi"
+        applicationId = "com.vanipy.ajuk"
         minSdk = 23
         targetSdk = 35
         versionCode = 1
@@ -66,7 +66,7 @@ val measuredClasses: FileCollection
         val jar = file("$buildDir/intermediates/runtime_app_classes_jar/debug/bundleDebugClassesToRuntimeJar/classes.jar")
         val tree = if (jar.exists()) zipTree(jar) else fileTree("$buildDir/intermediates/javac/debug/compileDebugJavaWithJavac/classes")
         return tree.matching {
-            include("com/vanipy/sapi/**")
+            include("com/vanipy/ajuk/**")
             exclude("**/R.class", "**/R\$*.class", "**/BuildConfig.class")
         }
     }

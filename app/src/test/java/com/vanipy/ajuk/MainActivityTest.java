@@ -1,4 +1,4 @@
-package com.vanipy.sapi;
+package com.vanipy.ajuk;
 
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertTrue;

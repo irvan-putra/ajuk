@@ -1,10 +1,10 @@
 name: patuh consistency gate
 
-# Family consistency checks from irvan-putra/patuh, required for sapi.
+# Family consistency checks from irvan-putra/patuh, required for ajuk.
 # On every push to main: source gate on the exact pushed tree. A manual
 # dispatch also builds a debug APK and byte-checks the packaged icon
 # pre-publish, and verifies the currently live release (post-publish).
-# sapi's icon_mode is custom (system-default icon): family icon geometry
+# ajuk's icon_mode is custom (system-default icon): family icon geometry
 # is visual-review only and cannot fail the gate.
 on:
   push:
@@ -18,7 +18,7 @@ jobs:
   source-gate:
     uses: irvan-putra/patuh/.github/workflows/release-gate.yml@bf8240db4905516bcbbb67c3d41798f4869d7fbe
     with:
-      app: sapi
+      app: ajuk
       published: false
 
   build-debug-apk:
@@ -46,7 +46,7 @@ jobs:
     needs: build-debug-apk
     uses: irvan-putra/patuh/.github/workflows/release-gate.yml@bf8240db4905516bcbbb67c3d41798f4869d7fbe
     with:
-      app: sapi
+      app: ajuk
       published: false
       candidate_apk_artifact: debug-apk
 
@@ -54,7 +54,7 @@ jobs:
     if: github.event_name == 'workflow_dispatch'
     uses: irvan-putra/patuh/.github/workflows/release-gate.yml@bf8240db4905516bcbbb67c3d41798f4869d7fbe
     with:
-      app: sapi
+      app: ajuk
       published: true
 
   identity:
