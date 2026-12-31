@@ -86,6 +86,7 @@ One line per open item, and the line points at the issue that carries it.
 - [#3 Coverage gate at 100%, no exclusions: JVM unit tests, the ratchet, and the emulator smoke in the check list](https://github.com/irvan-putra/ajuk/issues/3)
 
 Built with AI assistance (Instinct, Rapi (biks.ai) and others). Not everything has been reviewed by Irvan.
+- [#3 Coverage gate at 100%, no exclusions: JVM unit tests, the ratchet, and the emulator smoke in the check list](https://github.com/irvan-putra/ajuk/issues/3)
 
 ## Who wrote the commits
 
